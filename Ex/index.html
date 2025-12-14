@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        tbody, tr, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </Style>
+</head>
+<body>
+    <h2><b>Câu 1: Bài tập về thẻ video</b></h2>
+    <p><b>Yêu cầu: </b>Tạo thư mục đặt tên là videos, sau đó để video bất kỳ vào thư mục videos đó. Tiếp theo, chèn video đó vào trang web bằng cách sử dụng thẻ video và thẻ source. Đường dẫn video là dạng relative (Đường dẫn tương đối). Đặt kích thước video có width bằng 720 và height bằng 405 (tương đương tỷ lệ 16/9).</p>
+    <video width="720" height="405" type="relative" controls autoplay loop muted>
+        <source src="video/video-1.mp4">
+    </video>
+
+    
+    <h3><b>Câu 2: Bài tập về thẻ table</b></h3>
+    <p><b>Yêu cầu: </b>Dùng thẻ table, thead, tbody, tr, th, td đã được học để vẽ bảng sau: </p>
+
+    <table>
+        <tbody>
+            <tr>
+                <td colspan="3" style="text-align: center;"><b>Hóa đơn số 1234</b></td>
+                <td style="text-align: center;"><b>Ngày 20/11/2022</b></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <p><b>Thông tin khách hàng </b></p>
+                    <p>Họ tên: Đặng Phương Nam</p>
+                    <p>Số điện thoại: 0123456789</p>
+                    <p>Địa chỉ: số 123, đường Abc, thành phố Hà Nội</p>
+                </td>
+                <td colspan="2">
+                    <p><b>Thông tin vận chuyển đơn hàng</b></p>
+                    <p>Họ tên: Đặng Phương Nam</p>
+                    <p>Số điện thoại: 098292234</p>
+                    <p>Địa chỉ: Số 234, Đường XYZ, Hồ Chí Minh</p>
+                </td>
+            </tr>
+            <tr style="font-weight: bold;">
+                <td>Tên sản phẩm</td>
+                <td>Số lượng</td>
+                <td>Đơn giá</td>
+                <td>Thành tiền</td>
+            </tr>
+            <tr>
+                <td>Giày nam cao cấp</td>
+                <td>2</td>
+                <td>800.000đ</td>
+                <td>1.600.000đ</td>
+            </tr>
+            <tr>
+                <td>Giày nữ cao cấp</td>
+                <td>1</td>
+                <td>500.000đ</td>
+                <td>1.000.000đ</td>
+            </tr>
+            <tr>
+                <td colspan="3"> <b>Tạm tính</b></td>
+                <td>2.600.000</td>
+            </tr>
+            <tr>
+                <td colspan="3"> <b>Thuế VAT 10%</b></td>
+                <td>260.000đ</td>
+            </tr>
+            <tr>
+                <td colspan="3"> <b>Tổng tiền</b></td>
+                <td>2.860.000đ</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2><b>Câu 4: Bài tập về thẻ iframe</b></h2>
+    <iframe src="https://www.youtube.com/watch?v=pIsOTB43pXc&t=1s" frameborder="0"></iframe>
+    <iframe src="https://www.google.com/maps?ll=21.036897,105.834667&z=13&t=m&hl=vi&gl=US&mapclient=embed&cid=7065731937148685644" frameborder="0"></iframe>
+</body>
+</html>
